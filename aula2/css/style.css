@@ -1,0 +1,80 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    /* background-color: #39c217; */
+}
+
+.logo {
+    width: 150px;
+}
+
+.menu{
+    margin-right: 200px;
+    font-size: 20px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+.sobre {
+    /* background-color: aqua; */
+    
+}
+
+.sobre .infos_sobre {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    gap: 100px;
+    
+}
+
+.sobre .fotoRosto {
+    width: 200px;
+    border-radius: 100%;
+}
+.sobre p {
+    max-width: 450px;
+    font-size: 18px;
+}
+
+.filmes {
+    /* background-color: blueviolet; */
+}
+
+.filmes .filme {
+    padding: 25px;
+}
+
+.filmes .filme img {
+    height: 250px;
+    width: 170px;
+}
+
+.filmes .filme {
+    display: flex;
+    gap: 30px;
+}
+
+.filmes .filme .infos {
+    max-width: 550px;
+    /* align-self: center; */
+}
+
+
+footer {
+    /* background-color: coral; */
+    align-content: center;
+    justify-items: center;
+    height: 100px;
+}
